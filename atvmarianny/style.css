@@ -1,0 +1,63 @@
+body{
+    background-color: #EDBABA;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+
+}
+
+header{
+    font-size: 40px;
+    color: #791b25;
+    background-color: #EF8D81;
+    text-align: center;
+    letter-spacing: 2px;
+  
+}
+
+main{
+    justify-content: center;
+    display: flex;
+    gap: 30px;
+}
+
+h2{
+   color:  #791b25;
+}
+
+h3{
+    color:  #791b25;
+
+}
+
+input, select{
+   
+    width: 90%;
+    padding: 5px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #791b25;
+    
+
+}
+
+
+section {
+    background-color: #f6e3e5;
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 5px 15px #EF8D81;
+    outline: none;
+    margin-top: 50px;
+}
+
+button{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+    color: #f6e3e5;
+    border-radius: 10px;
+    background-color: #791b25;
+    cursor: pointer;
+    width: 300px;
+    padding: 10px;
+}
